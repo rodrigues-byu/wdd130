@@ -558,3 +558,706 @@ footer p {
         padding: 15px;
     }
 }
+
+/* =================================
+   PÁGINA DE PASSEIOS
+================================= */
+
+.trips-hero {
+    min-height: 490px;
+    height: 62vh;
+    max-height: 650px;
+    position: relative;
+    overflow: hidden;
+    color: white;
+    background: #29483e;
+}
+
+.trips-hero > img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.trips-hero-shade {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg,
+            rgba(8, 28, 23, .82),
+            rgba(8, 28, 23, .15));
+}
+
+.trips-hero-content {
+    position: absolute;
+    top: 50%;
+    left: 10%;
+    transform: translateY(-50%);
+    max-width: 610px;
+}
+
+.trips-hero h1 {
+    margin: 0;
+    font: 600 clamp(64px, 8vw, 105px)/.92 var(--display);
+}
+
+.trips-hero h1 em {
+    color: #d4f36a;
+    font-style: normal;
+}
+
+.trips-hero-content > p:not(.eyebrow) {
+    max-width: 410px;
+    margin: 20px 0 25px;
+    color: rgba(255, 255, 255, .82);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* INTRODUÇÃO */
+
+.trips-intro {
+    padding: 82px 0 48px;
+    display: grid;
+    grid-template-columns: 1fr .8fr;
+    align-items: end;
+    gap: 12%;
+}
+
+.trips-intro h2,
+.table-heading h2 {
+    margin: 0;
+    font: 600 clamp(42px, 5vw, 62px)/1.02 var(--display);
+}
+
+.trips-intro h2 em,
+.table-heading h2 em {
+    color: #78934b;
+    font-style: normal;
+}
+
+.trips-intro > p {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+/* CARDS DOS PASSEIOS */
+
+.trip-cards {
+    padding: 15px 0 95px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+}
+
+.trip-card {
+    display: grid;
+    grid-template-rows: 245px 1fr;
+    background: white;
+}
+
+.trip-card-featured {
+    grid-column: 1 / -1;
+    grid-template-columns: 1.05fr .95fr;
+    grid-template-rows: auto;
+}
+
+.trip-photo {
+    position: relative;
+    min-height: 220px;
+    overflow: hidden;
+}
+
+.trip-photo img {
+    width: 100%;
+    height: 100%;
+    min-height: 220px;
+    object-fit: cover;
+    transition: transform .5s;
+}
+
+.trip-card:hover .trip-photo img {
+    transform: scale(1.035);
+}
+
+.trip-number {
+    position: absolute;
+    top: 18px;
+    left: 18px;
+    padding: 8px 10px;
+    background: var(--lime);
+    color: var(--ink);
+    font-size: 8px;
+    font-weight: 700;
+}
+
+.trip-info {
+    padding: 27px 30px 30px;
+}
+
+.trip-meta {
+    display: flex;
+    justify-content: space-between;
+    color: #75816f;
+    font-size: 8px;
+    font-weight: 700;
+}
+
+.trip-info h3 {
+    margin: 13px 0;
+    color: var(--forest);
+    font: 600 32px var(--display);
+}
+
+.trip-info p {
+    color: #68736d;
+    font-size: 11px;
+    line-height: 1.85;
+}
+
+.trip-info ul {
+    padding-left: 17px;
+    color: #53635a;
+    font-size: 10px;
+    line-height: 1.9;
+}
+
+/* TABELA */
+
+.trip-table-section {
+    padding: 85px 0 90px;
+    background: #e8eade;
+}
+
+.table-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 40px;
+    margin-bottom: 32px;
+}
+
+.table-heading > p {
+    max-width: 350px;
+    color: #68736d;
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+.table-scroll {
+    overflow-x: auto;
+    background: white;
+}
+
+.trip-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 690px;
+    text-align: left;
+}
+
+.trip-table th,
+.trip-table td {
+    padding: 19px 17px;
+    border-bottom: 1px solid #e6e9e1;
+    color: #59665f;
+    font-size: 10px;
+    line-height: 1.6;
+}
+
+.trip-table thead th {
+    background: var(--forest);
+    color: white;
+    font-size: 8px;
+    text-transform: uppercase;
+}
+
+.trip-table tbody th {
+    color: var(--forest);
+    font-size: 11px;
+}
+
+.table-note {
+    margin-top: 13px;
+    color: #78837c;
+    font-size: 9px;
+}
+
+/* CHAMADA PARA AÇÃO */
+
+.trip-contact {
+    padding: 88px 7%;
+    background: var(--deep);
+    color: white;
+    text-align: center;
+}
+
+.trip-contact-inner {
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.trip-contact h2 {
+    margin: 0 0 18px;
+    font: 600 clamp(48px, 6vw, 72px)/.98 var(--display);
+}
+
+.trip-contact h2 em {
+    color: var(--lime);
+    font-style: normal;
+}
+
+.trip-contact-inner > p:not(.eyebrow) {
+    color: rgba(255, 255, 255, .7);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 760px) {
+
+    .trips-hero {
+        min-height: 500px;
+        height: 65vh;
+    }
+
+    .trips-hero-content {
+        left: 7%;
+        right: 7%;
+    }
+
+    .trips-intro {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding-top: 65px;
+    }
+
+    .trip-cards {
+        grid-template-columns: 1fr;
+        gap: 16px;
+        padding-bottom: 65px;
+    }
+
+    .trip-card-featured {
+        grid-column: auto;
+        grid-template-columns: 1fr;
+        grid-template-rows: 230px auto;
+    }
+
+    .trip-card {
+        grid-template-rows: 230px auto;
+    }
+
+    .table-heading {
+        display: block;
+    }
+
+    .table-heading > p {
+        margin-top: 18px;
+    }
+}
+
+@media (max-width: 560px) {
+
+    .trips-hero h1 {
+        font-size: 67px;
+    }
+
+    .trip-info {
+        padding: 23px 21px 25px;
+    }
+
+    .trip-info h3 {
+        font-size: 29px;
+    }
+
+    .trip-table-section {
+        padding: 65px 0;
+    }
+
+    .trip-contact {
+        padding: 70px 7%;
+    }
+}
+
+/* =====================================
+   PÁGINA PASSEIOS - ROTA DAS ÁGUAS
+===================================== */
+
+:root {
+    --tour-dark: #102f35;
+    --tour-green: #1d6559;
+    --tour-light: #eaf2ee;
+    --tour-orange: #e6a34a;
+    --tour-text: #35464a;
+}
+
+/* CABEÇALHO */
+
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background-color: var(--tour-dark);
+    color: white;
+    gap: 25px;
+}
+
+.logo {
+    color: white;
+    text-decoration: none;
+    font-size: 1.5rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: var(--tour-orange);
+}
+
+.main-nav {
+    display: flex;
+    gap: 28px;
+    flex-wrap: wrap;
+}
+
+.main-nav a,
+.footer-nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.main-nav a:hover,
+.main-nav a.active,
+.footer-nav a:hover {
+    color: var(--tour-orange);
+}
+
+/* BANNER */
+
+.tours-hero {
+    min-height: 560px;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(90deg,
+            rgba(7, 29, 32, 0.88),
+            rgba(7, 29, 32, 0.15)),
+        url("https://images.unsplash.com/photo-1530789253388-582c481c54b0?auto=format&fit=crop&w=1800&q=90") center/cover no-repeat;
+    padding: 80px 9%;
+    color: white;
+}
+
+.hero-overlay {
+    max-width: 650px;
+}
+
+.eyebrow,
+.section-tag {
+    color: var(--tour-orange);
+    font-size: 0.8rem;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.tours-hero h1 {
+    font-size: clamp(2.8rem, 6vw, 5rem);
+    line-height: 1.05;
+    margin: 22px 0;
+}
+
+.tours-hero p {
+    font-size: 1.15rem;
+    line-height: 1.8;
+    max-width: 540px;
+    margin-bottom: 30px;
+}
+
+/* BOTÕES */
+
+.btn-primary {
+    display: inline-block;
+    background-color: var(--tour-orange);
+    color: var(--tour-dark);
+    padding: 16px 30px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 800;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: white;
+    transform: translateY(-3px);
+}
+
+/* INTRODUÇÃO */
+
+.tours-intro {
+    max-width: 800px;
+    margin: auto;
+    padding: 85px 25px 45px;
+    text-align: center;
+}
+
+.tours-intro h2,
+.comparison-heading h2 {
+    color: var(--tour-dark);
+    font-size: clamp(2rem, 4vw, 3rem);
+    margin: 18px 0;
+}
+
+.tours-intro p,
+.comparison-heading p {
+    color: var(--tour-text);
+    line-height: 1.8;
+    font-size: 1.05rem;
+}
+
+/* CARTÕES */
+
+.tours-section {
+    padding: 30px 7% 90px;
+    background-color: var(--tour-light);
+}
+
+.tour-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+    max-width: 1250px;
+    margin: auto;
+}
+
+.tour-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.tour-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.tour-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    display: block;
+}
+
+.tour-content {
+    padding: 28px;
+}
+
+.tour-level {
+    display: inline-block;
+    color: var(--tour-green);
+    background-color: var(--tour-light);
+    font-size: 0.75rem;
+    font-weight: 800;
+    padding: 8px 12px;
+    border-radius: 30px;
+    letter-spacing: 1px;
+}
+
+.tour-content h3 {
+    color: var(--tour-dark);
+    font-size: 1.5rem;
+    margin: 18px 0 12px;
+}
+
+.tour-content p {
+    color: var(--tour-text);
+    line-height: 1.7;
+    min-height: 145px;
+}
+
+.tour-info {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 18px 0;
+    border-top: 1px solid #e3e9e6;
+    color: var(--tour-green);
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.tour-link {
+    color: var(--tour-green);
+    text-decoration: none;
+    font-weight: 800;
+}
+
+.tour-link:hover {
+    color: var(--tour-orange);
+}
+
+/* TABELA */
+
+.comparison-section {
+    padding: 90px 7%;
+    max-width: 1250px;
+    margin: auto;
+}
+
+.comparison-heading {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 40px;
+}
+
+.table-container {
+    overflow-x: auto;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.07);
+}
+
+.tour-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    min-width: 650px;
+}
+
+.tour-table th {
+    background-color: var(--tour-dark);
+    color: white;
+    text-align: left;
+    padding: 20px;
+}
+
+.tour-table td {
+    padding: 22px 20px;
+    color: var(--tour-text);
+    border-bottom: 1px solid #e5ece8;
+}
+
+.tour-table tbody tr:hover {
+    background-color: var(--tour-light);
+}
+
+.difficulty {
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-weight: 800;
+    font-size: 0.8rem;
+}
+
+.easy {
+    background: #d9f1df;
+    color: #246b39;
+}
+
+.medium {
+    background: #fff0cf;
+    color: #8a5b0a;
+}
+
+.hard {
+    background: #f9dada;
+    color: #9b3030;
+}
+
+/* CHAMADA FINAL */
+
+.tours-cta {
+    text-align: center;
+    padding: 90px 25px;
+    background:
+        linear-gradient(rgba(10, 43, 45, 0.9),
+            rgba(10, 43, 45, 0.9)),
+        url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1600&q=85") center/cover;
+    color: white;
+}
+
+.tours-cta h2 {
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    margin: 20px 0;
+}
+
+.tours-cta p {
+    max-width: 600px;
+    margin: 0 auto 30px;
+    line-height: 1.8;
+}
+
+/* RODAPÉ */
+
+.site-footer {
+    background-color: var(--tour-dark);
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.footer-logo {
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+.site-footer p {
+    color: #d0ded9;
+}
+
+.footer-nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 20px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 900px) {
+    .tour-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .site-header {
+        flex-direction: column;
+    }
+
+    .main-nav {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 600px) {
+    .tours-hero {
+        min-height: 500px;
+        padding: 60px 7%;
+    }
+
+    .tour-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .tour-content p {
+        min-height: auto;
+    }
+
+    .tours-intro {
+        padding-top: 60px;
+    }
+
+    .comparison-section {
+        padding: 60px 5%;
+    }
+
+    .main-nav {
+        gap: 15px;
+        font-size: 0.9rem;
+    }
+}
