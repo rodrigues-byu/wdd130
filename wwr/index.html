@@ -5,89 +5,128 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Valdeclecio Rodrigues | WDD 130</title>
+    <title>Página Inicial | Aventuras de Rafting</title>
 
     <meta name="description"
-      content="Conheça Valdeclecio Rodrigues, estudante de WDD 130, sua história pessoal, sua família e sua cidade natal, Sobral, no Ceará.">
+      content="Descubra aventuras emocionantes de rafting em corredeiras, conheça nossos passeios guiados e inscreva-se na nossa newsletter.">
 
     <meta name="author" content="Valdeclecio Rodrigues">
 
-    <link rel="stylesheet" href="estilos/estilos.css">
+    <link rel="stylesheet" href="rafting.css">
 </head>
 
 <body>
 
-    <header>
-        <nav>
-            <a href="#">Página Inicial</a>
-            <a href="wwr/">Site de Rafting</a>
-            <a href="wwr/mapa-do-site.html">Mapa do Site</a>
-            <a href="https://br.linkedin.com/in/valdeclecio-rodrigues-b81b2567">
-                Perfil Valdeclecio
-            </a>
-            <a href="https://facebook.com">Página do Facebook</a>
+    <header class="site-header">
+        <a href="index.html" class="logo-link">
+            <img src="imagens/rafti.png" Logo Aventuras de Rafting" class="logo">
+        </a>
+
+        <nav class="main-nav" aria-label="Navegação principal">
+            <a href="index.html" aria-current="page">Início</a>
+            <a href="sobre.html">Sobre Nós</a>
+            <a href="passeios.html">Passeios</a>
+            <a href="contato.html">Contato</a>
         </nav>
     </header>
 
     <main>
-        <h1>Valdeclecio Rodrigues | WDD 130</h1>
+        <section class="hero" aria-label="Destaque principal">
+            <img src="imagens/raft.png"
+              alt="Equipe remando em corredeiras intensas de rio cercadas por montanhas"
+              class="hero-img">
+            <div class="hero-overlay">
+                <h1>Sinta a Emoção das Corredeiras</h1>
+                <p>Expedições seguras e inesquecíveis para iniciantes e aventureiros experientes.
+                </p>
+                <a href="passeios.html" class="cta-button">Explorar Passeios</a>
+            </div>
+        </section>
 
-        <img src="imagens/perfil.png" alt="Olá, meu nome é Valdeclecio Rodrigues" width="200">
+        <section class="newsletter-section" aria-labelledby="newsletter-titulo">
+            <div class="newsletter-box">
+                <h2 id="newsletter-titulo">Receba Novidades e Ofertas</h2>
+                <p>Cadastre-se na nossa newsletter para saber sobre temporadas, promoções e rotas.
+                </p>
 
-        <p class="indentacao">
-            Meu nome é Valdeclecio Rodrigues, sou natural de Sobral, no Ceará,
-            mas atualmente moro em Curitiba, no Paraná. Sou casado e tenho
-            quatro filhos, que são uma parte muito importante da minha vida.
-            Sou formado em Engenharia de Produção e estou sempre buscando
-            novos conhecimentos e oportunidades para crescer tanto
-            profissionalmente quanto pessoalmente. Gosto de aprender coisas
-            novas, enfrentar desafios e desenvolver habilidades que
-            contribuam para o meu futuro. Também valorizo muito minha família,
-            meus princípios e minha fé. Acredito que, com dedicação, esforço
-            e perseverança, podemos alcançar nossos objetivos e construir
-            uma história de sucesso.
-        </p>
+                <form class="newsletter-form" action="#" method="post">
+                    <div class="form-group">
+                        <label for="nome">Nome</label>
+                        <input type="text" id="nome" name="nome" placeholder="Seu nome completo"
+                          required>
+                    </div>
 
-        <ul class="caixa">
-            <li>
-                <a href="https://churchofjesuschristtemples.org/recife-brazil-temple/"
-                  target="_blank" rel="noopener noreferrer">
-                    Templo de Recife
-                </a>
-            </li>
+                    <div class="form-group">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" placeholder="voce@exemplo.com"
+                          required>
+                    </div>
 
-            <li>
-                <a href="https://churchofjesuschristtemples.org/curitiba-brazil-temple/"
-                  target="_blank" rel="noopener noreferrer">
-                    Templo de Curitiba
-                </a>
-            </li>
+                    <button type="submit" class="submit-button">Inscrever-se</button>
+                </form>
+            </div>
+        </section>
 
-            <li>
-                <a href="https://churchofjesuschristtemples.org/salvador-brazil-temple/"
-                  target="_blank" rel="noopener noreferrer">
-                    Templo de Salvador
-                </a>
-            </li>
-        </ul>
+        <section class="grid-showcase" aria-label="Propósito e ofertas do site de rafting">
+            <h2 class="section-heading">Nosso Propósito e Nossas Ofertas</h2>
 
+            <div class="grid-container">
+                <article class="grid-card">
+                    <img src="images/corredeiras-guiadas.jpg"
+                      alt="Bote de rafting guiado por instrutor em águas agitadas">
+                    <div class="card-content">
+                        <h3>Expedições Guiadas com Segurança</h3>
+                        <p>
+                            Nossos guias certificados conduzem cada descida com equipamentos
+                            inspecionados, briefing completo e foco total na sua segurança,
+                            unindo adrenalina e respeito à natureza.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="grid-card">
+                    <img src="images/passeios-familia.jpg"
+                      alt="Grupo sorrindo em bote inflável em trecho calmo de rio">
+                    <div class="card-content">
+                        <h3>Rotas para Todos os Níveis</h3>
+                        <p>
+                            Oferecemos desde percursos tranquilos ideais para famílias e
+                            primeiras experiências até trechos técnicos de alta intensidade
+                            para quem busca desafios maiores.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="grid-card">
+                    <img src="images/natureza-rio.jpg"
+                      alt="Vista panorâmica do vale fluvial e mata preservada">
+                    <div class="card-content">
+                        <h3>Conexão com o Meio Ambiente</h3>
+                        <p>
+                            Promovemos o turismo sustentável em rios preservados, incentivando
+                            boas práticas ambientais e apoiando comunidades locais ao longo
+                            das trilhas e bases de apoio.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </section>
     </main>
 
-    <aside class="caixa">
-        <h2>Sobral, CE</h2>
+    <footer class="site-footer">
+        <p>&copy; 2026 🌴 Aventuras de Rafting 🌴 Valdeclecio Rodrigues</p>
 
-        <img src="imagens/arco-do-triunfo.png" alt="Arco do Triunfo localizado em Sobral, Ceará">
-
-        <p>
-            Foi construído em 1953, na gestão do prefeito Antônio Frota,
-            no local onde outrora existia um cruzeiro. A construção também
-            foi em comemoração da visita da imagem de Nossa Senhora de
-            Fátima ao Brasil, que então peregrinava pelo país.
-        </p>
-    </aside>
-
-    <footer>
-        <p>&copy; 2026 🌴 Valdeclecio Rodrigues 🌴 Sobral, Ceará</p>
+        <nav class="social-links" aria-label="Redes sociais">
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer">
+                <img src="images/facebook.png" alt="Facebook">
+            </a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">
+                <img src="images/instagram.png" alt="Instagram">
+            </a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer">
+                <img src="images/youtube.png" alt="YouTube">
+            </a>
+        </nav>
     </footer>
 
 </body>

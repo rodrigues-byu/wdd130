@@ -1261,3 +1261,337 @@ footer p {
         font-size: 0.9rem;
     }
 }
+
+/* ==============================
+   CONFIGURAÇÕES GERAIS
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --azul-escuro: #123047;
+    --azul: #087e8b;
+    --azul-claro: #d9f0f2;
+    --laranja: #ff8c42;
+    --branco: #ffffff;
+    --cinza: #f4f7f8;
+    --texto: #263238;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--texto);
+    background-color: var(--branco);
+    line-height: 1.6;
+}
+
+/* ==============================
+   CABEÇALHO E NAVEGAÇÃO
+============================== */
+
+.site-header {
+    background-color: var(--azul-escuro);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 7%;
+    gap: 25px;
+}
+
+.logo {
+    width: 100px;
+    height: auto;
+}
+
+.main-nav {
+    display: flex;
+    gap: 30px;
+}
+
+.main-nav a {
+    color: var(--branco);
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.main-nav a:hover,
+.main-nav a[aria-current="page"] {
+    color: var(--laranja);
+}
+
+/* ==============================
+   IMAGEM PRINCIPAL
+============================== */
+
+.hero {
+    position: relative;
+    width: 100%;
+    height: 550px;
+    overflow: hidden;
+}
+
+.hero-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 85%;
+    text-align: center;
+    color: var(--branco);
+    background: rgba(10, 35, 50, 0.72);
+    padding: 40px;
+    border-radius: 12px;
+}
+
+.hero-overlay h1 {
+    font-size: 2.8rem;
+    margin-bottom: 15px;
+}
+
+.hero-overlay p {
+    font-size: 1.2rem;
+    margin-bottom: 25px;
+}
+
+/* BOTÃO DE AÇÃO */
+
+.cta-button {
+    display: inline-block;
+    background-color: var(--laranja);
+    color: var(--azul-escuro);
+    padding: 14px 30px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.cta-button:hover {
+    background-color: var(--branco);
+    transform: scale(1.05);
+}
+
+/* ==============================
+   NEWSLETTER
+============================== */
+
+.newsletter-section {
+    background-color: var(--azul-claro);
+    padding: 60px 7%;
+}
+
+.newsletter-box {
+    max-width: 950px;
+    margin: auto;
+    text-align: center;
+}
+
+.newsletter-box h2 {
+    color: var(--azul-escuro);
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.newsletter-box p {
+    margin-bottom: 25px;
+}
+
+.newsletter-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr auto;
+    gap: 15px;
+    align-items: end;
+}
+
+.form-group {
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #aabcc2;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+.submit-button {
+    background-color: var(--azul);
+    color: var(--branco);
+    border: none;
+    padding: 14px 25px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.submit-button:hover {
+    background-color: var(--azul-escuro);
+}
+
+/* ==============================
+   GRID DE CONTEÚDO
+============================== */
+
+.grid-showcase {
+    padding: 70px 7%;
+    background-color: var(--cinza);
+}
+
+.section-heading {
+    text-align: center;
+    font-size: 2.2rem;
+    color: var(--azul-escuro);
+    margin-bottom: 40px;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.grid-card {
+    background-color: var(--branco);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.10);
+    transition: transform 0.3s;
+}
+
+.grid-card:hover {
+    transform: translateY(-8px);
+}
+
+.grid-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 25px;
+}
+
+.card-content h3 {
+    color: var(--azul);
+    font-size: 1.3rem;
+    margin-bottom: 12px;
+}
+
+/* ==============================
+   RODAPÉ
+============================== */
+
+.site-footer {
+    background-color: var(--azul-escuro);
+    color: var(--branco);
+    padding: 30px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.social-links {
+    display: flex;
+    gap: 15px;
+}
+
+.social-links img {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+    transition: transform 0.3s;
+}
+
+.social-links img:hover {
+    transform: scale(1.2);
+}
+
+/* ==============================
+   RESPONSIVIDADE
+============================== */
+
+@media (max-width: 850px) {
+
+    .grid-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .newsletter-form {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .submit-button {
+        grid-column: 1 / -1;
+    }
+
+    .hero-overlay h1 {
+        font-size: 2.2rem;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .site-header {
+        flex-direction: column;
+    }
+
+    .main-nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        height: 450px;
+    }
+
+    .hero-overlay {
+        width: 90%;
+        padding: 25px 15px;
+    }
+
+    .hero-overlay h1 {
+        font-size: 1.8rem;
+    }
+
+    .hero-overlay p {
+        font-size: 1rem;
+    }
+
+    .newsletter-form {
+        grid-template-columns: 1fr;
+    }
+
+    .submit-button {
+        grid-column: auto;
+    }
+
+    .grid-container {
+        grid-template-columns: 1fr;
+    }
+
+    .site-footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}
